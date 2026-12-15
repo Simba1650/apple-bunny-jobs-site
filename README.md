@@ -5,3 +5,5 @@
 固定网址：https://simba1650.github.io/apple-bunny-jobs-site/
 
 网页数据由本仓库的定时任务从固定的 [Vercel 生产站](https://apple-bunny-official-jobs.vercel.app/) 同步；每日更新时间以网页显示的 `generatedAt` 为准。GitHub 定时任务可能延迟；两站更新时间不同时，请以较新的已核验快照为准。可通过[公开岗位数据](https://simba1650.github.io/apple-bunny-jobs-site/data/site-data.json)核对完整岗位数与更新时间。企业目录入口不代表该企业有已核验的在招岗位。
+
+岗位首次在完整扫描中缺失时标记为 `MISSING`，连续两次完整扫描均未发现才标记为 `CLOSED`。扫描失败不计入次数。两种状态均不在首页展示。
