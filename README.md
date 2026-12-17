@@ -9,3 +9,5 @@
 岗位首次在完整扫描中缺失时标记为 `MISSING`，连续两次完整扫描均未发现才标记为 `CLOSED`。扫描失败不计入次数。两种状态均不在首页展示。
 
 只需查看更新时间时，可打开[快照摘要](https://simba1650.github.io/apple-bunny-jobs-site/site-data-meta.json)，查看 generatedAt 字段。时间末尾的 Z 表示 UTC，北京时间需加 8 小时。
+
+核对具体岗位时，请查看该岗位的 `last_checked`。`generatedAt` 记录整份数据的生成时间，未扫描企业的岗位仍保留上次核验时间。
