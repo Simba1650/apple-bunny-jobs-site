@@ -11,3 +11,5 @@
 只需查看更新时间时，可打开[快照摘要](https://simba1650.github.io/apple-bunny-jobs-site/site-data-meta.json)，查看 generatedAt 字段。时间末尾的 Z 表示 UTC，北京时间需加 8 小时。
 
 核对具体岗位时，请查看该岗位的 `last_checked`。`generatedAt` 记录整份数据的生成时间，未扫描企业的岗位仍保留上次核验时间。
+
+统计公开数据中的在招数时，仅计入 `NEW`、`ACTIVE`、`UPDATED`。实习岗位同时属于对应的企业板块，汇总时请避免重复计算。
